@@ -1,0 +1,19 @@
+# Master AI + Backend Development
+
+A learning log. Each folder is one day/module with its own README (what I learned) and a runnable demo.
+
+## Index
+
+| Folder | Topic |
+|---|---|
+| [day-01-chat-api-basics](day-01-chat-api-basics/) | How chat APIs work (Anthropic Python SDK) |
+
+## Setup
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate        # Windows
+pip install anthropic
+```
+
+API keys live in the `ANTHROPIC_API_KEY` environment variable (see `.env.example`). Never commit real keys.
