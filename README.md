@@ -6,7 +6,8 @@ A learning log. Each folder is one day/module with its own README (what I learne
 
 | Folder | Topic |
 |---|---|
-| [day-01-chat-api-basics](day-01-chat-api-basics/) | How chat APIs work (Anthropic Python SDK) |
+| [week1/day-01-chat-api-basics](week1/day-01-chat-api-basics/) | How chat APIs work (Anthropic Python SDK) |
+| [week1/day-02-docker-basics](week1/day-02-docker-basics/) | Docker basics, Postgres in a container |
 
 ## Setup
 
