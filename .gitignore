@@ -14,7 +14,7 @@ venv/
 
 # Java
 *.class
-lib/*.jar
+*.jar
 
 # OS / editor
 .DS_Store
